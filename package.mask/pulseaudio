@@ -1,0 +1,8 @@
+### re'add for compatability for now
+#media-sound/pulseaudio daemon
+
+#media-libs/libpulse
+
+media-sound/pulseaudio-daemon
+
+#media-sound/pulseaudio-ctl 

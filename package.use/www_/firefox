@@ -1,0 +1,20 @@
+# no sneaky downloading of binary blobs on first run, please...
+# and also disable skia; as this seems to try to pull in neon stuff
+www-client/firefox gmp-autoupdate -skia system-harfbuzz system-icu system-jpeg system-libevent system-libvpx
+# requirements of firefox
+
+media-libs/libvpx postproc
+
+# kill  pulseaudio 
+www-client/firefox  -pulseaudio alsa jack pipewire sndio
+
+www-client/firefox wayland wifi geckodriver hwaccel libproxy screencast system-av1 system-png
+
+www-client/firefox geckodriver gmp-autoupdate hwaccel libproxy screencast system-png system-av1
+
+
+# USE="clang dbus hardened jack lto openh264 pgo system-harfbuzz system-icu system-jpeg 
+#   system-libevent system-libvpx system-webp wayland wifi* -debug -eme-free -geckodriver 
+# (-gmp-autoupdate) -hwaccel -libproxy% -screencast (-selinux) -sndio -system-av1 -system-png
+
+# eme-free die @ openh264 etc proto's
