@@ -1,0 +1,1 @@
+net-wireless/gqrx -pulseaudio portaudio -gr-audio

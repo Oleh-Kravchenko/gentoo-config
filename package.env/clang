@@ -1,0 +1,12 @@
+llvm-core/clang compiler-clang
+llvm-core/llvm compiler-clang
+llvm-runtimes/libcxx compiler-clang
+llvm-runtimes/libcxxabi compiler-clang
+llvm-runtimes/compiler-rt compiler-clang
+llvm-runtimes/compiler-rt-sanitizers compiler-clang
+llvm-runtimes/libunwind compiler-clang
+llvm-core/lld compiler-clang
+llvm-core/polly compiler-clang
+
+dev-lang/python polly
+# map the package you'd like to use polly with thereon.
